@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "selectedShell": "zmp",
+  "displayName": "Zeta ZMP",
+  "shellLayout": "src/components/ShellLayout.tsx",
+  "appLayout": "src/app/(app)/layout.tsx",
+  "allowedShellImports": [
+    "@/components/olympus/starter-shells/zmp"
+  ],
+  "forbiddenShellImports": [
+    "@/components/zeta/layouts/appshell-athenaos"
+  ],
+  "preserveExistingScreen": true,
+  "replaceOnlyWithExplicitUserRequest": true
+}

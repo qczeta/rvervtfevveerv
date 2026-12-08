@@ -1,0 +1,21 @@
+node_modules/
+.next/
+.next-*/
+.vercel/
+.env.local
+.DS_Store
+*.log
+.proto/selections/
+
+# User-submitted prompt history is intentionally trackable
+!/PROMPT_HISTORY.jsonl
+
+# Generated design system — refresh via Olympus Design Studio (read-only)
+src/components/zeta/
+src/components/shadcn/
+src/components/shadcncraft/
+src/icons/
+src/design-system/
+design-manifest.json
+src/components/olympus/
+starter-shells.json

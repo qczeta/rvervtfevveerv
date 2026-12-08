@@ -1,0 +1,10 @@
+@import '../design-system/tokens/globals.css';
+
+@import "tailwindcss" source(none);
+@source "../**/*.{js,ts,jsx,tsx,mdx}";
+@config "../../tailwind.config.ts";
+
+html,
+body {
+  height: 100%;
+}

@@ -1,0 +1,29 @@
+{
+  "designSystem": {
+    "name": "olympus",
+    "description": "Olympus design system — tokens, specs, and React components synced from git",
+    "source": "olympus",
+    "path": "src/design-system/",
+    "refresh": "Olympus Design Studio → Refresh design system, or scripts/refresh-design-system.sh"
+  },
+  "external": [
+    {
+      "name": "Recharts",
+      "npm": "recharts",
+      "docsUrl": "https://recharts.github.io",
+      "preset": "recharts"
+    },
+    {
+      "name": "D3",
+      "npm": "d3",
+      "docsUrl": "https://d3js.org",
+      "preset": "d3"
+    },
+    {
+      "name": "React Flow",
+      "npm": "@xyflow/react",
+      "docsUrl": "https://reactflow.dev",
+      "preset": "react-flow"
+    }
+  ]
+}
